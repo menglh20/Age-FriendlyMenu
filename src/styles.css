@@ -1,0 +1,69 @@
+:root{
+  --fs: 1.25rem;
+  --pad: 16px;
+  --radius: 16px;
+}
+
+body{
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size: var(--fs);
+  line-height: 1.45;
+  background: #fff;
+  color: #111;
+}
+
+button, input, select, textarea{
+  font: inherit;
+}
+
+.app{
+  min-height: 100vh;
+  padding: var(--pad);
+  background: #fff;
+  color: #111;
+}
+
+.card{
+  border-radius: var(--radius);
+  padding: 14px 12px;
+  border: 1px solid rgba(0,0,0,0.18);
+  background: #fff;
+}
+
+.btn{
+  border: none;
+  border-radius: var(--radius);
+  padding: 14px 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.btn-primary{
+  background: #111;
+  color: #fff;
+}
+
+.btn-ghost{
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.18);
+}
+
+.row{
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.list{
+  display: grid;
+  gap: 10px;
+}
+
+.big-choice{
+  width: min(520px, 100%);
+  padding: 22px;
+  font-size: 1.15em;
+  text-align: left;
+}
